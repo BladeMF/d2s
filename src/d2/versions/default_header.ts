@@ -4,7 +4,8 @@ import { BitWriter } from "../../binary/bitwriter";
 
 const difficulties = ["normal", "nm", "hell"];
 
-export function readHeader(char: types.ID2S, reader: BitReader, constants: types.IConstantData) {
+export function readHeader(char: types.ID2S, reader: BitReader, constants: types.IConstantData)
+{
   char.header.filesize = reader.ReadUInt32(); //0x0008
   char.header.checksum = reader.ReadUInt32().toString(16).padStart(8, "0"); //0x000c
   reader.SkipBytes(4); //0x0010
@@ -21,7 +22,7 @@ export function readHeader(char: types.ID2S, reader: BitReader, constants: types
   if (char.header.version > 0x63) {
     reader.SeekByte(20);
   }
-  
+
   char.header.status = _readStatus(reader.ReadUInt8()); //0x0024
   char.header.progression = reader.ReadUInt8(); //0x0025
   char.header.active_arms = reader.ReadUInt16(); //0x0026 [unk = 0x0, 0x0]
@@ -47,17 +48,19 @@ export function readHeader(char: types.ID2S, reader: BitReader, constants: types
   char.header.merc_experience = reader.ReadUInt32(); //0x00bb
   if (char.header.version == 0x69) {
     reader.SkipBytes(228);
-  } else  if (char.header.version > 0x61) {
+  } else if (char.header.version > 0x61) {
+    reader.SkipBytes(144);
+  } else {
     reader.SkipBytes(144);
   }
-  
+
   reader.SkipBytes(4); //0x014f [quests header identifier = 0x57, 0x6f, 0x6f, 0x21 "Woo!"]
   reader.SkipBytes(4); //0x0153 [version = 0x6, 0x0, 0x0, 0x0]
   reader.SkipBytes(2); //0x0153 [quests header length = 0x2a, 0x1]
   char.header.quests_normal = _readQuests(reader.ReadArray(96)); //0x0159
   char.header.quests_nm = _readQuests(reader.ReadArray(96)); //0x01b9
   char.header.quests_hell = _readQuests(reader.ReadArray(96)); //0x0219
-  
+
   reader.SkipBytes(2); //0x0279 [waypoint header identifier = 0x57, 0x53 "WS"]
   reader.SkipBytes(4); //0x027b [waypoint header version = 0x1, 0x0, 0x0, 0x0]
   reader.SkipBytes(2); //0x027f [waypoint header length = 0x50, 0x0]
@@ -67,7 +70,8 @@ export function readHeader(char: types.ID2S, reader: BitReader, constants: types
   char.header.npcs = _readNPCData(reader.ReadArray(0x30)); //0x02cc
 }
 
-export function writeHeader(char: types.ID2S, writer: BitWriter, constants: types.IConstantData) {
+export function writeHeader(char: types.ID2S, writer: BitWriter, constants: types.IConstantData)
+{
   writer
     .WriteUInt32(0x0) //0x0008 (filesize. needs to be writen after all data)
     .WriteUInt32(0x0); //0x000c (checksum. needs to be calculated after all data writer)
@@ -130,12 +134,14 @@ export function writeHeader(char: types.ID2S, writer: BitWriter, constants: type
     .WriteArray(_writeNPCData(char.header.npcs)); //0x02cc [npc introduction data... unk]
 }
 
-function _classId(name: string, constants: types.IConstantData): number {
+function _classId(name: string, constants: types.IConstantData): number
+{
   if (!name) return -1;
   return constants.classes.findIndex((c) => c && c.n == name);
 }
 
-function _skillId(name: string, constants: types.IConstantData): number {
+function _skillId(name: string, constants: types.IConstantData): number
+{
   //default to "attack" if empty string or can't find spellname.
   if (name === "") return 0;
   if (!name) return -1;
@@ -143,7 +149,8 @@ function _skillId(name: string, constants: types.IConstantData): number {
   return idx >= 0 ? idx : 0;
 }
 
-function _readStatus(byte: number): types.IStatus {
+function _readStatus(byte: number): types.IStatus
+{
   const status = {} as types.IStatus;
   status.hardcore = ((byte >>> 2) & 1) === 1;
   status.died = ((byte >>> 3) & 1) === 1;
@@ -152,7 +159,8 @@ function _readStatus(byte: number): types.IStatus {
   return status;
 }
 
-function _writeStatus(status: types.IStatus): Uint8Array {
+function _writeStatus(status: types.IStatus): Uint8Array
+{
   const arr = new Uint8Array(1);
   arr[0] |= status.hardcore ? 1 << 2 : 0;
   arr[0] |= status.died ? 1 << 3 : 0;
@@ -161,7 +169,8 @@ function _writeStatus(status: types.IStatus): Uint8Array {
   return arr;
 }
 
-function _readCharMenuAppearance(bytes: Uint8Array, constants: types.IConstantData): types.ICharMenuAppearance {
+function _readCharMenuAppearance(bytes: Uint8Array, constants: types.IConstantData): types.ICharMenuAppearance
+{
   const appearance = {} as types.ICharMenuAppearance;
   const reader = new BitReader(bytes);
   const graphics = reader.ReadArray(16);
@@ -185,7 +194,8 @@ function _readCharMenuAppearance(bytes: Uint8Array, constants: types.IConstantDa
   return appearance;
 }
 
-function _writeCharMenuAppearance(appearance: types.ICharMenuAppearance, constants: types.IConstantData): Uint8Array {
+function _writeCharMenuAppearance(appearance: types.ICharMenuAppearance, constants: types.IConstantData): Uint8Array
+{
   const writer = new BitWriter(32);
   writer.length = 32 * 8;
 
@@ -235,7 +245,8 @@ function _writeCharMenuAppearance(appearance: types.ICharMenuAppearance, constan
   return writer.ToArray();
 }
 
-function _readAssignedSkills(bytes: Uint8Array, constants: types.IConstantData): string[] {
+function _readAssignedSkills(bytes: Uint8Array, constants: types.IConstantData): string[]
+{
   const skills = [] as string[];
   const reader = new BitReader(bytes);
   for (let i = 0; i < 16; i++) {
@@ -248,7 +259,8 @@ function _readAssignedSkills(bytes: Uint8Array, constants: types.IConstantData):
   return skills;
 }
 
-function _writeAssignedSkills(skills: string[], constants: types.IConstantData): Uint8Array {
+function _writeAssignedSkills(skills: string[], constants: types.IConstantData): Uint8Array
+{
   const writer = new BitWriter(64);
   writer.length = 64 * 8;
   skills = skills || [];
@@ -264,7 +276,8 @@ function _writeAssignedSkills(skills: string[], constants: types.IConstantData):
   return writer.ToArray();
 }
 
-function _readDifficulty(bytes: Uint8Array): types.IDifficulty {
+function _readDifficulty(bytes: Uint8Array): types.IDifficulty
+{
   const difficulty = {} as types.IDifficulty;
   difficulty.Normal = bytes[0];
   difficulty.Nightmare = bytes[1];
@@ -272,7 +285,8 @@ function _readDifficulty(bytes: Uint8Array): types.IDifficulty {
   return difficulty;
 }
 
-function _writeDifficulty(difficulty: types.IDifficulty): Uint8Array {
+function _writeDifficulty(difficulty: types.IDifficulty): Uint8Array
+{
   const writer = new BitWriter(3);
   writer.length = 3 * 8;
   writer.WriteUInt8(difficulty.Normal);
@@ -281,7 +295,8 @@ function _writeDifficulty(difficulty: types.IDifficulty): Uint8Array {
   return writer.ToArray();
 }
 
-function _readQuests(bytes: Uint8Array): types.IQuests {
+function _readQuests(bytes: Uint8Array): types.IQuests
+{
   const quests = {} as types.IQuests;
   const reader = new BitReader(bytes);
   quests.act_i = {} as types.IActIQuests;
@@ -331,7 +346,8 @@ function _readQuests(bytes: Uint8Array): types.IQuests {
   return quests; //sizeof [0x0060]
 }
 
-function _writeQuests(quests: types.IQuests): Uint8Array {
+function _writeQuests(quests: types.IQuests): Uint8Array
+{
   const writer = new BitWriter(96);
   writer.length = 96 * 8;
   const difficultyCompleted = +quests.act_v.completed || +quests.act_v.eve_of_destruction.is_completed;
@@ -380,7 +396,8 @@ function _writeQuests(quests: types.IQuests): Uint8Array {
     .ToArray();
 }
 
-function _readQuest(bytes: Uint8Array): types.IQuest {
+function _readQuest(bytes: Uint8Array): types.IQuest
+{
   const quest = {} as types.IQuest;
   const reader = new BitReader(bytes);
   quest.is_completed = reader.ReadBit() === 1;
@@ -402,7 +419,8 @@ function _readQuest(bytes: Uint8Array): types.IQuest {
   return quest;
 }
 
-function _writeQuest(quest: types.IQuest): Uint8Array {
+function _writeQuest(quest: types.IQuest): Uint8Array
+{
   const writer = new BitWriter(2);
   writer.length = 2 * 8;
   writer.WriteBit(+quest.is_completed);
@@ -424,7 +442,8 @@ function _writeQuest(quest: types.IQuest): Uint8Array {
   return writer.ToArray();
 }
 
-function _readWaypointData(bytes: Uint8Array): types.IWaypointData {
+function _readWaypointData(bytes: Uint8Array): types.IWaypointData
+{
   const waypoints = {} as types.IWaypointData;
   const reader = new BitReader(bytes);
   for (let i = 0; i < difficulties.length; i++) {
@@ -433,7 +452,8 @@ function _readWaypointData(bytes: Uint8Array): types.IWaypointData {
   return waypoints;
 }
 
-function _readWaypoints(bytes: Uint8Array): types.IWaypoints {
+function _readWaypoints(bytes: Uint8Array): types.IWaypoints
+{
   const waypoints = {} as types.IWaypoints;
   const reader = new BitReader(bytes);
   reader.SkipBytes(2); //unk = 0x2, 0x
@@ -485,7 +505,8 @@ function _readWaypoints(bytes: Uint8Array): types.IWaypoints {
   return waypoints;
 }
 
-function _writeWaypointData(waypoints: types.IWaypointData): Uint8Array {
+function _writeWaypointData(waypoints: types.IWaypointData): Uint8Array
+{
   const writer = new BitWriter(72);
   writer.length = 72 * 8;
   for (let i = 0; i < difficulties.length; i++) {
@@ -495,7 +516,8 @@ function _writeWaypointData(waypoints: types.IWaypointData): Uint8Array {
   return writer.ToArray();
 }
 
-function _writeWaypoints(waypoints: types.IWaypoints): Uint8Array {
+function _writeWaypoints(waypoints: types.IWaypoints): Uint8Array
+{
   const writer = new BitWriter(24);
   writer.length = 24 * 8;
   writer.WriteArray(new Uint8Array([0x02, 0x01]));
@@ -559,7 +581,8 @@ function _writeWaypoints(waypoints: types.IWaypoints): Uint8Array {
   return writer.ToArray();
 }
 
-function _readNPCData(bytes: Uint8Array): types.INPCData {
+function _readNPCData(bytes: Uint8Array): types.INPCData
+{
   const npcs = { normal: {}, nm: {}, hell: {} } as types.INPCData;
   const reader = new BitReader(bytes);
   for (let j = 0; j < 3; j++) {
@@ -657,7 +680,8 @@ function _readNPCData(bytes: Uint8Array): types.INPCData {
   return npcs;
 }
 
-function _writeNPCData(npcs: types.INPCData): Uint8Array {
+function _writeNPCData(npcs: types.INPCData): Uint8Array
+{
   const writer = new BitWriter(0x30);
   writer.length = 0x30 * 8;
   if (npcs) {

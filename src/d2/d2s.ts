@@ -13,11 +13,13 @@ const defaultConfig = {
   sortProperties: true,
 } as types.IConfig;
 
-function reader(buffer: Uint8Array) {
+function reader(buffer: Uint8Array)
+{
   return new BitReader(buffer);
 }
 
-async function read(buffer: Uint8Array, constants?: types.IConstantData, userConfig?: types.IConfig): Promise<types.ID2S> {
+async function read(buffer: Uint8Array, constants?: types.IConstantData, userConfig?: types.IConfig): Promise<types.ID2S>
+{
   const char = {} as types.ID2S;
   const reader = new BitReader(buffer);
   const config = Object.assign(defaultConfig, userConfig);
@@ -31,6 +33,7 @@ async function read(buffer: Uint8Array, constants?: types.IConstantData, userCon
   await readSkills(char, reader, constants);
   await items.readCharItems(char, reader, constants, config);
   await items.readCorpseItems(char, reader, constants, config);
+  char.merc_items = [] as types.IItem[];
   if (char.header.status.expansion) {
     await items.readMercItems(char, reader, constants, config);
     await items.readGolemItems(char, reader, constants, config);
@@ -44,7 +47,8 @@ async function readItem(
   version: number,
   constants?: types.IConstantData,
   userConfig?: types.IConfig
-): Promise<types.IItem> {
+): Promise<types.IItem>
+{
   const reader = new BitReader(buffer);
   const config = Object.assign(defaultConfig, userConfig);
   if (!constants) {
@@ -55,11 +59,13 @@ async function readItem(
   return item;
 }
 
-function writer(buffer: Uint8Array) {
+function writer(buffer: Uint8Array)
+{
   return new BitWriter();
 }
 
-async function write(data: types.ID2S, constants?: types.IConstantData, userConfig?: types.IConfig): Promise<Uint8Array> {
+async function write(data: types.ID2S, constants?: types.IConstantData, userConfig?: types.IConfig): Promise<Uint8Array>
+{
   const config = Object.assign(defaultConfig, userConfig);
   const writer = new BitWriter();
   writer.WriteArray(await writeHeader(data));
@@ -84,7 +90,8 @@ async function writeItem(
   version: number,
   constants?: types.IConstantData,
   userConfig?: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   const config = Object.assign(defaultConfig, userConfig);
   const writer = new BitWriter();
   if (!constants) {

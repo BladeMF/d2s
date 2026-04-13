@@ -15,7 +15,8 @@ export async function read(
   constants?: types.IConstantData,
   version?: number | null,
   userConfig?: types.IConfig
-): Promise<types.IStash> {
+): Promise<types.IStash>
+{
   const stash = {} as types.IStash;
   const reader = new BitReader(buffer);
   const config = Object.assign(defaultConfig, userConfig);
@@ -45,7 +46,8 @@ export async function read(
   return stash;
 }
 
-async function readStashHeader(stash: types.IStash, reader: BitReader) {
+async function readStashHeader(stash: types.IStash, reader: BitReader)
+{
   const header = reader.ReadUInt32();
   switch (header) {
     // Resurrected
@@ -78,6 +80,8 @@ async function readStashHeader(stash: types.IStash, reader: BitReader) {
 
       stash.pageCount = reader.ReadUInt32();
       break;
+    case 0x1c0ea: // RoW header of some sort
+      break;
     default:
       debugger;
       throw new Error(
@@ -86,14 +90,16 @@ async function readStashHeader(stash: types.IStash, reader: BitReader) {
   }
 }
 
-async function readStashPages(stash: types.IStash, reader: BitReader, version: number, constants: types.IConstantData) {
+async function readStashPages(stash: types.IStash, reader: BitReader, version: number, constants: types.IConstantData)
+{
   stash.pages = [];
   for (let i = 0; i < stash.pageCount; i++) {
     await readStashPage(stash, reader, version, constants);
   }
 }
 
-async function readStashPage(stash: types.IStash, reader: BitReader, version: number, constants: types.IConstantData) {
+async function readStashPage(stash: types.IStash, reader: BitReader, version: number, constants: types.IConstantData)
+{
   const page: types.IStashPage = {
     items: [],
     name: "",
@@ -112,7 +118,8 @@ async function readStashPage(stash: types.IStash, reader: BitReader, version: nu
   stash.pages.push(page);
 }
 
-async function readStashPart(stash: types.IStash, reader: BitReader, version: number, constants: types.IConstantData) {
+async function readStashPart(stash: types.IStash, reader: BitReader, version: number, constants: types.IConstantData)
+{
   const page: types.IStashPage = {
     items: [],
     name: "",
@@ -128,7 +135,8 @@ export async function write(
   constants: types.IConstantData,
   version: number,
   userConfig?: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   const config = Object.assign(defaultConfig, userConfig);
   const writer = new BitWriter();
   if (!constants) {
@@ -145,7 +153,8 @@ export async function write(
   return writer.ToArray();
 }
 
-async function writeStashHeader(data: types.IStash): Promise<Uint8Array> {
+async function writeStashHeader(data: types.IStash): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   if (data.type === types.EStashType.private) {
     writer.WriteString("CSTM", 4);
@@ -171,7 +180,8 @@ async function writeStashSection(
   page: types.IStashPage,
   constants: types.IConstantData,
   userConfig: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteUInt32(0xaa55aa55);
   writer.WriteUInt32(data.hardcore ? 0 : 1);
@@ -191,7 +201,8 @@ async function writeStashPages(
   version: number,
   constants: types.IConstantData,
   config: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   const writer = new BitWriter();
 
   for (let i = 0; i < data.pages.length; i++) {
@@ -206,7 +217,8 @@ async function writeStashPage(
   version: number,
   constants: types.IConstantData,
   config: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   const writer = new BitWriter();
 
   writer.WriteString("ST", 2);

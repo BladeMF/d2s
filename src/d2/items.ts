@@ -2,14 +2,16 @@ import * as types from "./types";
 import { BitReader } from "../binary/bitreader";
 import { BitWriter } from "../binary/bitwriter";
 
-enum ItemType {
+enum ItemType
+{
   Armor = 0x01,
   Shield = 0x02, //treated the same as armor... only here to be able to parse nokkas jsons
   Weapon = 0x03,
   Other = 0x04,
 }
 
-enum Quality {
+enum Quality
+{
   Low = 0x01,
   Normal = 0x02,
   Superior = 0x03,
@@ -22,21 +24,24 @@ enum Quality {
 
 // prettier-ignore
 //huffman tree
-const HUFFMAN = [[[[["w","u"],[["8",["y",["5",["j",[]]]]],"h"]],["s",[["2","n"],"x"]]],[[["c",["k","f"]],"b"],[["t","m"],["9","7"]]]],[" ",[[[["e","d"],"p"],["g",[[["z","q"],"3"],["v","6"]]]],[["r","l"],["a",[["1",["4","0"]],["i","o"]]]]]]];
+const HUFFMAN = [[[[["w", "u"], [["8", ["y", ["5", ["j", []]]]], "h"]], ["s", [["2", "n"], "x"]]], [[["c", ["k", "f"]], "b"], [["t", "m"], ["9", "7"]]]], [" ", [[[["e", "d"], "p"], ["g", [[["z", "q"], "3"], ["v", "6"]]]], [["r", "l"], ["a", [["1", ["4", "0"]], ["i", "o"]]]]]]];
 // prettier-ignore
 const HUFFMAN_LOOKUP = { "0": { "v": 223, "l": 8 }, "1": { "v": 31, "l": 7 }, "2": { "v": 12, "l": 6 }, "3": { "v": 91, "l": 7 }, "4": { "v": 95, "l": 8 }, "5": { "v": 104, "l": 8 }, "6": { "v": 123, "l": 7 }, "7": { "v": 30, "l": 5 }, "8": { "v": 8, "l": 6 }, "9": { "v": 14, "l": 5 }, " ": { "v": 1, "l": 2 }, "a": { "v": 15, "l": 5 }, "b": { "v": 10, "l": 4 }, "c": { "v": 2, "l": 5 }, "d": { "v": 35, "l": 6 }, "e": { "v": 3, "l": 6 }, "f": { "v": 50, "l": 6 }, "g": { "v": 11, "l": 5 }, "h": { "v": 24, "l": 5 }, "i": { "v": 63, "l": 7 }, "j": { "v": 232, "l": 9 }, "k": { "v": 18, "l": 6 }, "l": { "v": 23, "l": 5 }, "m": { "v": 22, "l": 5 }, "n": { "v": 44, "l": 6 }, "o": { "v": 127, "l": 7 }, "p": { "v": 19, "l": 5 }, "q": { "v": 155, "l": 8 }, "r": { "v": 7, "l": 5 }, "s": { "v": 4, "l": 4 }, "t": { "v": 6, "l": 5 }, "u": { "v": 16, "l": 5 }, "v": { "v": 59, "l": 7 }, "w": { "v": 0, "l": 5 }, "x": { "v": 28, "l": 5 }, "y": { "v": 40, "l": 7 }, "z": { "v": 27, "l": 8 } };
 
-export async function readCharItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig) {
+export async function readCharItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig)
+{
   char.items = await readItems(reader, char.header.version, constants, config, char);
 }
 
-export async function writeCharItems(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array> {
+export async function writeCharItems(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteArray(await writeItems(char.items, char.header.version, constants, config));
   return writer.ToArray();
 }
 
-export async function readMercItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig) {
+export async function readMercItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig)
+{
   char.merc_items = [] as types.IItem[];
   const header = reader.ReadString(2); //0x0000 [merc item list header = "jf"]
   if (header !== "jf") {
@@ -52,7 +57,8 @@ export async function readMercItems(char: types.ID2S, reader: BitReader, constan
   }
 }
 
-export async function writeMercItems(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array> {
+export async function writeMercItems(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteString("jf", 2);
   if (char.header.merc_id && parseInt(char.header.merc_id, 16) !== 0) {
@@ -62,7 +68,8 @@ export async function writeMercItems(char: types.ID2S, constants: types.IConstan
   return writer.ToArray();
 }
 
-export async function readGolemItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig) {
+export async function readGolemItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig)
+{
   const header = reader.ReadString(2); //0x0000 [golem item list header = "kf"]
   if (header !== "kf") {
     // header is not present in first save after char is created
@@ -78,7 +85,8 @@ export async function readGolemItems(char: types.ID2S, reader: BitReader, consta
   }
 }
 
-export async function writeGolemItems(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array> {
+export async function writeGolemItems(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteString("kf", 2);
   if (char.golem_item) {
@@ -90,7 +98,8 @@ export async function writeGolemItems(char: types.ID2S, constants: types.IConsta
   return writer.ToArray();
 }
 
-export async function readCorpseItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig) {
+export async function readCorpseItems(char: types.ID2S, reader: BitReader, constants: types.IConstantData, config: types.IConfig)
+{
   char.corpse_items = [] as types.IItem[];
   const header = reader.ReadString(2); //0x0000 [item list header = 0x4a, 0x4d "JM"]
   if (header !== "JM") {
@@ -109,7 +118,8 @@ export async function readCorpseItems(char: types.ID2S, reader: BitReader, const
   }
 }
 
-export async function writeCorpseItem(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array> {
+export async function writeCorpseItem(char: types.ID2S, constants: types.IConstantData, config: types.IConfig): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteString("JM", 2);
   writer.WriteUInt16(char.is_dead);
@@ -128,13 +138,18 @@ export async function readItems(
   constants: types.IConstantData,
   config: types.IConfig,
   char?: types.ID2S
-) {
+)
+{
   const items = [] as types.IItem[];
   const header = reader.ReadString(2); //0x0000 [item list header = 0x4a, 0x4d "JM"]
   if (header !== "JM") {
     // header is not present in first save after char is created
     if (char?.header.level === 1) {
       return []; // TODO: return starter items based on class
+    }
+    if (header.charCodeAt(0) == 0xfffd && header.charCodeAt(1) == 0xfffd) {
+      reader.SkipBits(reader.bits.length - reader.offset);
+      return []; // TODO: I don't know what this is. It is after gems and materials stashes
     }
 
     throw new Error(`Item list header 'JM' not found at position ${reader.offset - 2 * 8}`);
@@ -152,7 +167,8 @@ export async function writeItems(
   version: number,
   constants: types.IConstantData,
   config: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteString("JM", 2);
   writer.WriteUInt16(items.length);
@@ -168,7 +184,8 @@ export async function readItem(
   originalConstants: types.IConstantData,
   config: types.IConfig,
   parent?: types.IItem
-): Promise<types.IItem> {
+): Promise<types.IItem>
+{
   if (version <= 0x60) {
     const header = reader.ReadString(2); //0x0000 [item header = 0x4a, 0x4d "JM"]
     if (header !== "JM") {
@@ -305,7 +322,6 @@ export async function readItem(
     //magical properties
     let magic_attributes = _readMagicProperties(reader, constants);
     item.magic_attributes = magic_attributes;
-
     while (plist_flag > 0) {
       if (plist_flag & 1) {
         item.set_list_count += 1;
@@ -325,19 +341,81 @@ export async function readItem(
         item.runeword_attributes = magic_attributes;
       }
     }
+
+    if (version === 105) {
+      const trailBitPos = reader.offset;
+      const P = trailBitPos % 8;
+      // Always read the trail bit (it's always present as alignment padding for v105 non-simple items).
+      // The trail bit is bit 0 of monsterId. The PRESENCE of chronicle data is indicated by
+      // flag bit 28 (b27_31[1]) in the item header, not by the trail bit value.
+      // Using the trail bit value alone misses items with even monsterId (trail bit = 0).
+      const trailBit = reader.ReadBit();
+      // Enter the chronicle trail branch when:
+      //   - trail bit = 1 (monsterId is odd; also covers TES/stash-quantity items), OR
+      //   - flag bit 28 (b27_31[1]) is set (chronicle flag; handles even monsterId where trail bit = 0)
+      const hasChronicleData = trailBit === 1
+        || (item._unknown_data.b27_31 && item._unknown_data.b27_31[1] === 1);
+      if (hasChronicleData) {
+        // Chronicle data present. Read gap bits to reach byte boundary, then trail bytes.
+        const gapSize = 7 - P;
+        const gapBits = gapSize > 0 ? reader.ReadUInt16(gapSize) : 0;
+        reader.Align();
+        // Read trail bytes. Stash stack-quantity carriers use a single trailing byte.
+        const trailStart = reader.offset;
+        const firstByte = reader.ReadUInt8(8);
+        let trailData: Uint8Array;
+        if (_usesStashChronicleQuantity(item)) {
+          trailData = new Uint8Array([firstByte]);
+        } else if (firstByte === 0) {
+          trailData = new Uint8Array([0]);
+        } else {
+          reader.SkipBytes(3);
+          const byte4 = reader.ReadUInt8(8);
+          reader.SeekBit(trailStart);
+          trailData = reader.ReadArray(byte4 & 0xF0 ? 7 : 6);
+        }
+        // Decode chronicle: monsterId (16 bits) and timestamp (25 bits).
+        // Bit 0 of monsterId = trailBit (can be 0 for even monsterId).
+        // Bits 1..gapSize = gapBits. Bits (gapSize+1)..15 = from trail bytes.
+        const trailReader = new BitReader(trailData);
+        const trailMidBits = 8 + P;
+        const trailMid = trailReader.ReadUInt16(trailMidBits);
+        const timestamp = trailReader.ReadUInt32(25);
+        const monsterId = trailBit | (gapBits << 1) | (trailMid << (gapSize + 1));
+        item.chronicle = { monsterId, timestamp } as types.IChronicle;
+
+        if (_usesStashChronicleQuantity(item)) {
+          const quantity = (monsterId - 1) >> 1;
+          if (quantity > 0) {
+            item.quantity = quantity;
+          }
+        }
+      }
+    }
   }
-  if (version === 105 && reader.ReadBit()) {
-      reader.SkipBits(8);
+
+  if (version === 105 && item.simple_item) {
+    if (reader.ReadBit()) {
+      item._unknown_data.trail_data = reader.ReadArray(1);
+      if (_usesStashSimpleTrailQuantity(item)) {
+        const quantity = item._unknown_data.trail_data[0] || 0;
+        if (quantity > 0) {
+          item.quantity = quantity;
+        }
+      }
+    }
   }
+
   reader.Align();
 
   if (item.nr_of_items_in_sockets > 0 && item.simple_item === 0) {
     item.socketed_items = [];
     for (let i = 0; i < item.nr_of_items_in_sockets; i++) {
       item.socketed_items.push(await readItem(reader, version, constants, config, item));
+
     }
   }
-  
+
   return item;
 }
 
@@ -346,7 +424,8 @@ export async function writeItem(
   version: number,
   constants: types.IConstantData,
   config: types.IConfig
-): Promise<Uint8Array> {
+): Promise<Uint8Array>
+{
   if (item._unknown_data === undefined) {
     item._unknown_data = {};
   }
@@ -474,6 +553,31 @@ export async function writeItem(
     if (item.given_runeword === 1) {
       _writeMagicProperties(writer, item.runeword_attributes, constants);
     }
+
+    if (version === 105) {
+      if (item.chronicle) {
+        const P = writer.offset % 8;
+        // Bit 0 of monsterId serves as the chronicle flag
+        writer.WriteBit(1);
+        // Write remaining 15 bits of monsterId (bits 1-15)
+        writer.WriteUInt16(item.chronicle.monsterId >> 1, 15);
+        writer.WriteUInt32(item.chronicle.timestamp, 25);
+        writer.Align();
+        // Pad to match trail byte count: 6 bytes (P<=2) or 7 bytes (P>=3)
+        writer.WriteArray(new Uint8Array(P < 3 ? 1 : 2));
+      } else {
+        writer.WriteBit(0);
+      }
+    }
+  }
+
+  if (version === 105 && item.simple_item) {
+    if (item._unknown_data.trail_data) {
+      writer.WriteBit(1);
+      writer.WriteArray(item._unknown_data.trail_data);
+    } else {
+      writer.WriteBit(0);
+    }
   }
 
   writer.Align();
@@ -486,7 +590,8 @@ export async function writeItem(
   return writer.ToArray();
 }
 
-function _readSimpleBits(item: types.IItem, reader: BitReader, version: number, constants: types.IConstantData, config: types.IConfig) {
+function _readSimpleBits(item: types.IItem, reader: BitReader, version: number, constants: types.IConstantData, config: types.IConfig)
+{
   //init so we do not have npe's
   item._unknown_data = {};
   //1.10-1.14d
@@ -553,8 +658,17 @@ function _readSimpleBits(item: types.IItem, reader: BitReader, version: number, 
       }
     }
     item.type = item.type.trim().replace(/\0/g, "");
+
     let details = _GetItemTXT(item, constants);
     item.categories = details?.c;
+
+    if (_usesStashFlagQuantity(item, details)) {
+      const amount = _decodeStashFlagQuantity(item);
+      if (amount > 0) {
+        item.quantity = amount;
+      }
+    }
+
     if (item?.categories?.includes("Any Armor")) {
       item.type_id = ItemType.Armor;
     } else if (item?.categories?.includes("Weapon")) {
@@ -573,19 +687,34 @@ function _readSimpleBits(item: types.IItem, reader: BitReader, version: number, 
   }
 }
 
-function _lookupRareId(name: string, constants: types.IConstantData): number {
+function _lookupRareId(name: string, constants: types.IConstantData): number
+{
   //some inconsistencies with txt data and nokka. so have to hack it with startsWith
   return constants.rare_names.findIndex(
     (k) => k && (k.n.toLowerCase().startsWith(name.toLowerCase()) || name.toLowerCase().startsWith(k.n.toLowerCase()))
   );
 }
 
-function _writeSimpleBits(writer: BitWriter, version: number, item: types.IItem, constants: types.IConstantData, config: types.IConfig) {
+function _writeSimpleBits(writer: BitWriter, version: number, item: types.IItem, constants: types.IConstantData, config: types.IConfig)
+{
+  let b5_10 = item._unknown_data.b5_10 || new Uint8Array(6);
+  let b12 = item._unknown_data.b12 || new Uint8Array(1);
+
+  const details = _GetItemTXT(item, constants);
+  if (_usesStashFlagQuantity(item, details) && item.quantity != null) {
+    const amount = Math.max(0, Math.min(127, item.quantity | 0));
+    b5_10 = new Uint8Array(6);
+    for (let i = 0; i < 6; i++) {
+      b5_10[i] = (amount >> i) & 1;
+    }
+    b12 = new Uint8Array([(amount >> 6) & 1]);
+  }
+
   writer.WriteBits(item._unknown_data.b0_3 || new Uint8Array(4), 4);
   writer.WriteBit(item.identified);
-  writer.WriteBits(item._unknown_data.b5_10 || new Uint8Array(6), 6);
+  writer.WriteBits(b5_10, 6);
   writer.WriteBit(item.socketed);
-  writer.WriteBits(item._unknown_data.b12 || new Uint8Array(1), 1);
+  writer.WriteBits(b12, 1);
   writer.WriteBit(item.new);
   writer.WriteBits(item._unknown_data.b14_15 || new Uint8Array(2), 2);
   writer.WriteBit(item.is_ear);
@@ -640,7 +769,68 @@ function _writeSimpleBits(writer: BitWriter, version: number, item: types.IItem,
   }
 }
 
-export function _readMagicProperties(reader: BitReader, constants: types.IConstantData) {
+function _decodeStashFlagQuantity(item: types.IItem): number
+{
+  const b5_10 = item._unknown_data?.b5_10 || new Uint8Array(6);
+  const b12 = item._unknown_data?.b12 || new Uint8Array(1);
+  let amount = 0;
+  for (let i = 0; i < 6; i++) {
+    amount |= (b5_10[i] || 0) << i;
+  }
+  amount |= (b12[0] || 0) << 6;
+  return amount;
+}
+
+function _usesStashFlagQuantity(item: types.IItem, details?: any): boolean
+{
+  if (!_isStashStackLocation(item)) {
+    return false;
+  }
+
+  const categories: string[] = details?.c || item.categories || [];
+  if (categories.some((category: string) => category.includes("Rune") || category.includes("Gem") || category.includes("Material"))) {
+    return true;
+  }
+
+  // Diablo II essences are material-like stash stackables but only tagged as Miscellaneous.
+  return item.type === "tes" || item.type === "ceh" || item.type === "bet" || item.type === "fed";
+}
+
+function _usesStashChronicleQuantity(item: types.IItem): boolean
+{
+  if (!_isStashStackLocation(item)) {
+    return false;
+  }
+
+  const categories: string[] = item.categories || [];
+  if (categories.some((category: string) => category.includes("Quest") || category.includes("Potion") || category.includes("Rune") || category.includes("Gem") || category.includes("Material"))) {
+    return true;
+  }
+
+  return item.type === "tes" || item.type === "ceh" || item.type === "bet" || item.type === "fed";
+}
+
+function _usesStashSimpleTrailQuantity(item: types.IItem): boolean
+{
+  if (!_isStashStackLocation(item) || item.simple_item !== 1) {
+    return false;
+  }
+
+  const categories: string[] = item.categories || [];
+  if (categories.some((category: string) => category.includes("Potion") || category.includes("Rune") || category.includes("Gem") || category.includes("Material"))) {
+    return true;
+  }
+
+  return item.type === "rvl" || item.type === "rvs";
+}
+
+function _isStashStackLocation(item: types.IItem): boolean
+{
+  return item.alt_position_id === 5 && (item.location_id === 0 || item.location_id === 4);
+}
+
+export function _readMagicProperties(reader: BitReader, constants: types.IConstantData)
+{
   let id = reader.ReadUInt16(9);
   const magic_attributes = [];
   while (id != 0x1ff) {
@@ -701,12 +891,14 @@ export function _readMagicProperties(reader: BitReader, constants: types.IConsta
       values: values,
       name: constants.magical_properties[id].s,
     } as types.IMagicProperty);
+
     id = reader.ReadUInt16(9);
   }
   return magic_attributes;
 }
 
-export function _writeMagicProperties(writer: BitWriter, properties: types.IMagicProperty[], constants: types.IConstantData) {
+export function _writeMagicProperties(writer: BitWriter, properties: types.IMagicProperty[], constants: types.IConstantData)
+{
   if (properties) {
     for (let i = 0; i < properties.length; i++) {
       const property = properties[i];
@@ -762,7 +954,8 @@ export function _writeMagicProperties(writer: BitWriter, properties: types.IMagi
   writer.WriteUInt16(0x1ff, 9);
 }
 
-function _GetItemTXT(item: types.IItem, constants: types.IConstantData): any {
+function _GetItemTXT(item: types.IItem, constants: types.IConstantData): any
+{
   if (constants.armor_items[item.type]) {
     return constants.armor_items[item.type];
   } else if (constants.weapon_items[item.type]) {

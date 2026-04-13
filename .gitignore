@@ -3,3 +3,4 @@ lib
 node_modules
 .npmrc
 docs/editor/data
+.vscode

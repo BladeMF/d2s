@@ -1,0 +1,2639 @@
+{
+    "header": {
+        "identifier": "aa55aa55",
+        "version": 105,
+        "filesize": 1098,
+        "checksum": "dbc66cd5",
+        "name": "Mule-Warlock",
+        "status": {
+            "hardcore": false,
+            "died": false,
+            "expansion": false,
+            "ladder": false
+        },
+        "progression": 0,
+        "active_arms": 0,
+        "class": "Warlock",
+        "level": 1,
+        "created": 0,
+        "last_played": 1774204060,
+        "assigned_skills": [],
+        "left_skill": "Attack",
+        "right_skill": "Attack",
+        "left_swap_skill": "Attack",
+        "right_swap_skill": "Attack",
+        "menu_appearance": {
+            "head": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "torso": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "legs": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "right_arm": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "left_arm": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "right_hand": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "left_hand": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "shield": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special1": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special2": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special3": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special4": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special5": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special6": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special7": {
+                "graphic": 255,
+                "tint": 255
+            },
+            "special8": {
+                "graphic": 255,
+                "tint": 255
+            }
+        },
+        "difficulty": {
+            "Normal": 128,
+            "Nightmare": 0,
+            "Hell": 0
+        },
+        "map_id": 481757260,
+        "dead_merc": 0,
+        "merc_id": "0",
+        "merc_name_id": 0,
+        "merc_type": 0,
+        "merc_experience": 0,
+        "quests_normal": {
+            "act_i": {
+                "introduced": true,
+                "den_of_evil": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "sisters_burial_grounds": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "tools_of_the_trade": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_search_for_cain": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_forgotten_tower": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "sisters_to_the_slaughter": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_ii": {
+                "introduced": false,
+                "radaments_lair": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_horadric_staff": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "tainted_sun": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "arcane_sanctuary": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_summoner": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_seven_tombs": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_iii": {
+                "introduced": false,
+                "lam_esens_tome": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "khalims_will": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "blade_of_the_old_religion": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_golden_bird": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_blackened_temple": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_guardian": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_iv": {
+                "introduced": false,
+                "the_fallen_angel": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "terrors_end": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "hellforge": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_v": {
+                "introduced": false,
+                "siege_on_harrogath": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "rescue_on_mount_arreat": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "prison_of_ice": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "betrayal_of_harrogath": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "rite_of_passage": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "eve_of_destruction": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            }
+        },
+        "quests_nm": {
+            "act_i": {
+                "introduced": false,
+                "den_of_evil": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "sisters_burial_grounds": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "tools_of_the_trade": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_search_for_cain": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_forgotten_tower": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "sisters_to_the_slaughter": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_ii": {
+                "introduced": false,
+                "radaments_lair": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_horadric_staff": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "tainted_sun": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "arcane_sanctuary": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_summoner": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_seven_tombs": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_iii": {
+                "introduced": false,
+                "lam_esens_tome": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "khalims_will": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "blade_of_the_old_religion": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_golden_bird": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_blackened_temple": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_guardian": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_iv": {
+                "introduced": false,
+                "the_fallen_angel": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "terrors_end": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "hellforge": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_v": {
+                "introduced": false,
+                "siege_on_harrogath": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "rescue_on_mount_arreat": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "prison_of_ice": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "betrayal_of_harrogath": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "rite_of_passage": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "eve_of_destruction": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            }
+        },
+        "quests_hell": {
+            "act_i": {
+                "introduced": false,
+                "den_of_evil": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "sisters_burial_grounds": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "tools_of_the_trade": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_search_for_cain": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_forgotten_tower": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "sisters_to_the_slaughter": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_ii": {
+                "introduced": false,
+                "radaments_lair": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_horadric_staff": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "tainted_sun": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "arcane_sanctuary": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_summoner": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_seven_tombs": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_iii": {
+                "introduced": false,
+                "lam_esens_tome": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "khalims_will": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "blade_of_the_old_religion": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_golden_bird": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_blackened_temple": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "the_guardian": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_iv": {
+                "introduced": false,
+                "the_fallen_angel": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "terrors_end": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "hellforge": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            },
+            "act_v": {
+                "introduced": false,
+                "siege_on_harrogath": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "rescue_on_mount_arreat": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "prison_of_ice": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "betrayal_of_harrogath": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "rite_of_passage": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "eve_of_destruction": {
+                    "is_completed": false,
+                    "is_requirement_completed": false,
+                    "is_received": false,
+                    "closed": false,
+                    "done_recently": false
+                },
+                "completed": false
+            }
+        },
+        "waypoints": {
+            "normal": {
+                "act_i": {
+                    "rogue_encampement": true,
+                    "cold_plains": false,
+                    "stony_field": false,
+                    "dark_woods": false,
+                    "black_marsh": false,
+                    "outer_cloister": false,
+                    "jail_lvl_1": false,
+                    "inner_cloister": false,
+                    "catacombs_lvl_2": false
+                },
+                "act_ii": {
+                    "lut_gholein": false,
+                    "sewers_lvl_2": false,
+                    "dry_hills": false,
+                    "halls_of_the_dead_lvl_2": false,
+                    "far_oasis": false,
+                    "lost_city": false,
+                    "palace_cellar_lvl_1": false,
+                    "arcane_sanctuary": false,
+                    "canyon_of_the_magi": false
+                },
+                "act_iii": {
+                    "kurast_docks": false,
+                    "spider_forest": false,
+                    "great_marsh": false,
+                    "flayer_jungle": false,
+                    "lower_kurast": false,
+                    "kurast_bazaar": false,
+                    "upper_kurast": false,
+                    "travincal": false,
+                    "durance_of_hate_lvl_2": false
+                },
+                "act_iv": {
+                    "the_pandemonium_fortress": false,
+                    "city_of_the_damned": false,
+                    "river_of_flame": false
+                },
+                "act_v": {
+                    "harrogath": false,
+                    "frigid_highlands": false,
+                    "arreat_plateau": false,
+                    "crystalline_passage": false,
+                    "glacial_trail": false,
+                    "halls_of_pain": false,
+                    "frozen_tundra": false,
+                    "the_ancients_way": false,
+                    "worldstone_keep_lvl_2": false
+                }
+            },
+            "nm": {
+                "act_i": {
+                    "rogue_encampement": true,
+                    "cold_plains": false,
+                    "stony_field": false,
+                    "dark_woods": false,
+                    "black_marsh": false,
+                    "outer_cloister": false,
+                    "jail_lvl_1": false,
+                    "inner_cloister": false,
+                    "catacombs_lvl_2": false
+                },
+                "act_ii": {
+                    "lut_gholein": false,
+                    "sewers_lvl_2": false,
+                    "dry_hills": false,
+                    "halls_of_the_dead_lvl_2": false,
+                    "far_oasis": false,
+                    "lost_city": false,
+                    "palace_cellar_lvl_1": false,
+                    "arcane_sanctuary": false,
+                    "canyon_of_the_magi": false
+                },
+                "act_iii": {
+                    "kurast_docks": false,
+                    "spider_forest": false,
+                    "great_marsh": false,
+                    "flayer_jungle": false,
+                    "lower_kurast": false,
+                    "kurast_bazaar": false,
+                    "upper_kurast": false,
+                    "travincal": false,
+                    "durance_of_hate_lvl_2": false
+                },
+                "act_iv": {
+                    "the_pandemonium_fortress": false,
+                    "city_of_the_damned": false,
+                    "river_of_flame": false
+                },
+                "act_v": {
+                    "harrogath": false,
+                    "frigid_highlands": false,
+                    "arreat_plateau": false,
+                    "crystalline_passage": false,
+                    "glacial_trail": false,
+                    "halls_of_pain": false,
+                    "frozen_tundra": false,
+                    "the_ancients_way": false,
+                    "worldstone_keep_lvl_2": false
+                }
+            },
+            "hell": {
+                "act_i": {
+                    "rogue_encampement": true,
+                    "cold_plains": false,
+                    "stony_field": false,
+                    "dark_woods": false,
+                    "black_marsh": false,
+                    "outer_cloister": false,
+                    "jail_lvl_1": false,
+                    "inner_cloister": false,
+                    "catacombs_lvl_2": false
+                },
+                "act_ii": {
+                    "lut_gholein": false,
+                    "sewers_lvl_2": false,
+                    "dry_hills": false,
+                    "halls_of_the_dead_lvl_2": false,
+                    "far_oasis": false,
+                    "lost_city": false,
+                    "palace_cellar_lvl_1": false,
+                    "arcane_sanctuary": false,
+                    "canyon_of_the_magi": false
+                },
+                "act_iii": {
+                    "kurast_docks": false,
+                    "spider_forest": false,
+                    "great_marsh": false,
+                    "flayer_jungle": false,
+                    "lower_kurast": false,
+                    "kurast_bazaar": false,
+                    "upper_kurast": false,
+                    "travincal": false,
+                    "durance_of_hate_lvl_2": false
+                },
+                "act_iv": {
+                    "the_pandemonium_fortress": false,
+                    "city_of_the_damned": false,
+                    "river_of_flame": false
+                },
+                "act_v": {
+                    "harrogath": false,
+                    "frigid_highlands": false,
+                    "arreat_plateau": false,
+                    "crystalline_passage": false,
+                    "glacial_trail": false,
+                    "halls_of_pain": false,
+                    "frozen_tundra": false,
+                    "the_ancients_way": false,
+                    "worldstone_keep_lvl_2": false
+                }
+            }
+        },
+        "npcs": {
+            "normal": {
+                "warriv_act_ii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "charsi": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "warriv_act_i": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "kashya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "akara": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "gheed": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "greiz": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "jerhyn": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "meshif_act_ii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "geglash": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "lysnader": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "fara": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "drogan": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "alkor": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "hratli": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "ashera": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "cain_act_iii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "elzix": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "malah": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "anya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "natalya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "meshif_act_iii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "ormus": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "cain_act_v": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "qualkehk": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "nihlathak": {
+                    "intro": false,
+                    "congrats": false
+                }
+            },
+            "nm": {
+                "warriv_act_ii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "charsi": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "warriv_act_i": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "kashya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "akara": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "gheed": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "greiz": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "jerhyn": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "meshif_act_ii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "geglash": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "lysnader": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "fara": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "drogan": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "alkor": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "hratli": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "ashera": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "cain_act_iii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "elzix": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "malah": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "anya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "natalya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "meshif_act_iii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "ormus": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "cain_act_v": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "qualkehk": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "nihlathak": {
+                    "intro": false,
+                    "congrats": false
+                }
+            },
+            "hell": {
+                "warriv_act_ii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "charsi": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "warriv_act_i": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "kashya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "akara": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "gheed": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "greiz": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "jerhyn": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "meshif_act_ii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "geglash": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "lysnader": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "fara": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "drogan": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "alkor": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "hratli": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "ashera": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "cain_act_iii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "elzix": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "malah": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "anya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "natalya": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "meshif_act_iii": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "ormus": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "cain_act_v": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "qualkehk": {
+                    "intro": false,
+                    "congrats": false
+                },
+                "nihlathak": {
+                    "intro": false,
+                    "congrats": false
+                }
+            }
+        }
+    },
+    "attributes": {
+        "strength": 15,
+        "energy": 20,
+        "dexterity": 20,
+        "vitality": 25,
+        "current_hp": 55,
+        "max_hp": 55,
+        "current_mana": 20,
+        "max_mana": 20,
+        "current_stamina": 86,
+        "max_stamina": 86,
+        "level": 1
+    },
+    "skills": [
+        {
+            "id": 373,
+            "points": 0,
+            "name": "Summon Goatman"
+        },
+        {
+            "id": 374,
+            "points": 0,
+            "name": "Demonic Mastery"
+        },
+        {
+            "id": 375,
+            "points": 0,
+            "name": "Death Mark"
+        },
+        {
+            "id": 376,
+            "points": 0,
+            "name": "Summon Tainted"
+        },
+        {
+            "id": 377,
+            "points": 0,
+            "name": "Summon Defiler"
+        },
+        {
+            "id": 378,
+            "points": 0,
+            "name": "Blood Oath"
+        },
+        {
+            "id": 379,
+            "points": 0,
+            "name": "Engorge"
+        },
+        {
+            "id": 380,
+            "points": 0,
+            "name": "Blood Boil"
+        },
+        {
+            "id": 381,
+            "points": 0,
+            "name": "Consume"
+        },
+        {
+            "id": 382,
+            "points": 0,
+            "name": "Bind Demon"
+        },
+        {
+            "id": 383,
+            "points": 0,
+            "name": "Levitation Mastery"
+        },
+        {
+            "id": 384,
+            "points": 0,
+            "name": "Eldritch Blast"
+        },
+        {
+            "id": 385,
+            "points": 0,
+            "name": "Hex Bane"
+        },
+        {
+            "id": 386,
+            "points": 0,
+            "name": "Hex Siphon"
+        },
+        {
+            "id": 387,
+            "points": 0,
+            "name": "Psychic Ward"
+        },
+        {
+            "id": 388,
+            "points": 0,
+            "name": "Echoing Strike"
+        },
+        {
+            "id": 389,
+            "points": 0,
+            "name": "Hex Purge"
+        },
+        {
+            "id": 390,
+            "points": 0,
+            "name": "Blade Warp"
+        },
+        {
+            "id": 391,
+            "points": 0,
+            "name": "Cleave"
+        },
+        {
+            "id": 392,
+            "points": 0,
+            "name": "Mirrored Blades"
+        },
+        {
+            "id": 393,
+            "points": 0,
+            "name": "Sigil Lethargy"
+        },
+        {
+            "id": 394,
+            "points": 0,
+            "name": "Ring of Fire"
+        },
+        {
+            "id": 395,
+            "points": 0,
+            "name": "Miasma Bolt"
+        },
+        {
+            "id": 396,
+            "points": 0,
+            "name": "Sigil Rancor"
+        },
+        {
+            "id": 397,
+            "points": 0,
+            "name": "Enhanced Entropy"
+        },
+        {
+            "id": 398,
+            "points": 0,
+            "name": "Flame Wave"
+        },
+        {
+            "id": 399,
+            "points": 0,
+            "name": "Miasma Chains"
+        },
+        {
+            "id": 400,
+            "points": 0,
+            "name": "Sigil Death"
+        },
+        {
+            "id": 401,
+            "points": 0,
+            "name": "Apocalypse"
+        },
+        {
+            "id": 402,
+            "points": 0,
+            "name": "Abyss"
+        }
+    ],
+    "items": [
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 1,
+            "is_ear": 0,
+            "starter_item": 1,
+            "simple_item": 1,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 2,
+            "equipped_id": 0,
+            "position_x": 0,
+            "position_y": 0,
+            "alt_position_id": 0,
+            "type": "hp1",
+            "categories": [
+                "Healing Potion",
+                "Potion",
+                "Miscellaneous"
+            ],
+            "type_id": 4,
+            "nr_of_items_in_sockets": 0,
+            "type_name": "Minor Healing Potion",
+            "inv_file": "invhp1",
+            "inv_height": 1,
+            "inv_width": 1
+        },
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 1,
+            "is_ear": 0,
+            "starter_item": 1,
+            "simple_item": 1,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 2,
+            "equipped_id": 0,
+            "position_x": 1,
+            "position_y": 0,
+            "alt_position_id": 0,
+            "type": "hp1",
+            "categories": [
+                "Healing Potion",
+                "Potion",
+                "Miscellaneous"
+            ],
+            "type_id": 4,
+            "nr_of_items_in_sockets": 0,
+            "type_name": "Minor Healing Potion",
+            "inv_file": "invhp1",
+            "inv_height": 1,
+            "inv_width": 1
+        },
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 1,
+            "is_ear": 0,
+            "starter_item": 1,
+            "simple_item": 1,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 2,
+            "equipped_id": 0,
+            "position_x": 2,
+            "position_y": 0,
+            "alt_position_id": 0,
+            "type": "hp1",
+            "categories": [
+                "Healing Potion",
+                "Potion",
+                "Miscellaneous"
+            ],
+            "type_id": 4,
+            "nr_of_items_in_sockets": 0,
+            "type_name": "Minor Healing Potion",
+            "inv_file": "invhp1",
+            "inv_height": 1,
+            "inv_width": 1
+        },
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 1,
+            "is_ear": 0,
+            "starter_item": 1,
+            "simple_item": 1,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 2,
+            "equipped_id": 0,
+            "position_x": 3,
+            "position_y": 0,
+            "alt_position_id": 0,
+            "type": "hp1",
+            "categories": [
+                "Healing Potion",
+                "Potion",
+                "Miscellaneous"
+            ],
+            "type_id": 4,
+            "nr_of_items_in_sockets": 0,
+            "type_name": "Minor Healing Potion",
+            "inv_file": "invhp1",
+            "inv_height": 1,
+            "inv_width": 1
+        },
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "plist_flag": 7,
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 0,
+            "is_ear": 0,
+            "starter_item": 0,
+            "simple_item": 0,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 0,
+            "equipped_id": 0,
+            "position_x": 0,
+            "position_y": 0,
+            "alt_position_id": 5,
+            "type": "xlg",
+            "categories": [
+                "Gloves",
+                "Any Armor"
+            ],
+            "type_id": 1,
+            "nr_of_items_in_sockets": 0,
+            "id": 4186266244,
+            "level": 75,
+            "quality": 5,
+            "multiple_pictures": 0,
+            "class_specific": 0,
+            "set_id": 137,
+            "set_name": "Horazon's Legacy",
+            "timestamp": 0,
+            "defense_rating": 35,
+            "max_durability": 12,
+            "current_durability": 12,
+            "set_list_count": 3,
+            "magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        11
+                    ],
+                    "name": "dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        33
+                    ],
+                    "name": "maxhp"
+                },
+                {
+                    "id": 19,
+                    "values": [
+                        144
+                    ],
+                    "name": "tohit"
+                },
+                {
+                    "id": 48,
+                    "values": [
+                        140,
+                        270
+                    ],
+                    "name": "firemindam"
+                },
+                {
+                    "id": 136,
+                    "values": [
+                        10
+                    ],
+                    "name": "item_crushingblow"
+                }
+            ],
+            "set_attributes": [
+                [
+                    {
+                        "id": 93,
+                        "values": [
+                            30
+                        ],
+                        "name": "item_fasterattackrate"
+                    }
+                ],
+                [
+                    {
+                        "id": 62,
+                        "values": [
+                            7
+                        ],
+                        "name": "manadrainmindam"
+                    }
+                ],
+                [
+                    {
+                        "id": 60,
+                        "values": [
+                            7
+                        ],
+                        "name": "lifedrainmindam"
+                    }
+                ]
+            ],
+            "type_name": "Demonhide Gloves",
+            "reqstr": 20,
+            "inv_file": "invlgl",
+            "inv_height": 2,
+            "inv_width": 2,
+            "inv_transform": 8,
+            "item_quality": 1,
+            "displayed_magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        11
+                    ],
+                    "name": "dexterity",
+                    "description": "+11 to Dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        33
+                    ],
+                    "name": "maxhp",
+                    "description": "+33 to Life"
+                },
+                {
+                    "id": 19,
+                    "values": [
+                        144
+                    ],
+                    "name": "tohit",
+                    "description": "+144 to Attack Rating"
+                },
+                {
+                    "id": 48,
+                    "values": [
+                        140,
+                        270
+                    ],
+                    "name": "firemindam",
+                    "description": "Adds 140-270 fire damage"
+                },
+                {
+                    "id": 136,
+                    "values": [
+                        10
+                    ],
+                    "name": "item_crushingblow",
+                    "description": "+10% Chance of Crushing Blow"
+                }
+            ],
+            "displayed_runeword_attributes": [],
+            "combined_magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        11
+                    ],
+                    "name": "dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        33
+                    ],
+                    "name": "maxhp"
+                },
+                {
+                    "id": 19,
+                    "values": [
+                        144
+                    ],
+                    "name": "tohit"
+                },
+                {
+                    "id": 48,
+                    "values": [
+                        140,
+                        270
+                    ],
+                    "name": "firemindam"
+                },
+                {
+                    "id": 136,
+                    "values": [
+                        10
+                    ],
+                    "name": "item_crushingblow"
+                }
+            ],
+            "displayed_combined_magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        11
+                    ],
+                    "name": "dexterity",
+                    "description": "+11 to Dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        33
+                    ],
+                    "name": "maxhp",
+                    "description": "+33 to Life"
+                },
+                {
+                    "id": 19,
+                    "values": [
+                        144
+                    ],
+                    "name": "tohit",
+                    "description": "+144 to Attack Rating"
+                },
+                {
+                    "id": 48,
+                    "values": [
+                        140,
+                        270
+                    ],
+                    "name": "firemindam",
+                    "description": "Adds 140-270 fire damage"
+                },
+                {
+                    "id": 136,
+                    "values": [
+                        10
+                    ],
+                    "name": "item_crushingblow",
+                    "description": "+10% Chance of Crushing Blow"
+                }
+            ]
+        },
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 0,
+            "is_ear": 0,
+            "starter_item": 0,
+            "simple_item": 0,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 0,
+            "equipped_id": 0,
+            "position_x": 0,
+            "position_y": 2,
+            "alt_position_id": 5,
+            "type": "wa6",
+            "categories": [
+                "Grimoire",
+                "Any Shield",
+                "Any Armor",
+                "Second Hand",
+                "Warlock Item",
+                "Class Specific"
+            ],
+            "type_id": 1,
+            "nr_of_items_in_sockets": 0,
+            "id": 255746705,
+            "level": 75,
+            "quality": 6,
+            "multiple_pictures": 0,
+            "class_specific": 1,
+            "auto_affix_id": 37,
+            "rare_name_id": 156,
+            "rare_name": "Beast",
+            "rare_name_id2": 84,
+            "rare_name2": "Ward",
+            "magical_name_ids": [
+                149,
+                321,
+                267,
+                161,
+                null,
+                173
+            ],
+            "timestamp": 0,
+            "defense_rating": 48,
+            "max_durability": 20,
+            "current_durability": 20,
+            "magic_attributes": [
+                {
+                    "id": 7,
+                    "values": [
+                        5
+                    ],
+                    "name": "maxhp"
+                },
+                {
+                    "id": 16,
+                    "values": [
+                        93
+                    ],
+                    "name": "item_armor_percent"
+                },
+                {
+                    "id": 20,
+                    "values": [
+                        20
+                    ],
+                    "name": "toblock"
+                },
+                {
+                    "id": 52,
+                    "values": [
+                        3,
+                        5
+                    ],
+                    "name": "magicmindam"
+                },
+                {
+                    "id": 78,
+                    "values": [
+                        1
+                    ],
+                    "name": "item_attackertakesdamage"
+                },
+                {
+                    "id": 89,
+                    "values": [
+                        2
+                    ],
+                    "name": "item_lightradius"
+                },
+                {
+                    "id": 102,
+                    "values": [
+                        30
+                    ],
+                    "name": "item_fasterblockrate"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        387,
+                        2
+                    ],
+                    "name": "item_singleskill"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        396,
+                        1
+                    ],
+                    "name": "item_singleskill"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        402,
+                        2
+                    ],
+                    "name": "item_singleskill"
+                }
+            ],
+            "type_name": "Burnt Text",
+            "reqstr": 38,
+            "inv_file": "invbbb",
+            "inv_height": 2,
+            "inv_width": 2,
+            "item_quality": 1,
+            "transform_color": "lyel",
+            "displayed_magic_attributes": [
+                {
+                    "id": 7,
+                    "values": [
+                        5
+                    ],
+                    "name": "maxhp",
+                    "description": "+5 to Life"
+                },
+                {
+                    "id": 16,
+                    "values": [
+                        93
+                    ],
+                    "name": "item_armor_percent",
+                    "description": "+93% Enhanced Defense"
+                },
+                {
+                    "id": 20,
+                    "values": [
+                        20
+                    ],
+                    "name": "toblock",
+                    "description": "20% Increased Chance of Blocking"
+                },
+                {
+                    "id": 52,
+                    "values": [
+                        3,
+                        5
+                    ],
+                    "name": "magicmindam",
+                    "description": "Adds 3-5 magic damage"
+                },
+                {
+                    "id": 78,
+                    "values": [
+                        1
+                    ],
+                    "name": "item_attackertakesdamage",
+                    "description": "Attacker Takes Damage of 1"
+                },
+                {
+                    "id": 89,
+                    "values": [
+                        2
+                    ],
+                    "name": "item_lightradius",
+                    "description": "+2 to Light Radius"
+                },
+                {
+                    "id": 102,
+                    "values": [
+                        30
+                    ],
+                    "name": "item_fasterblockrate",
+                    "description": "+30% Faster Block Rate"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        387,
+                        2
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+2 to Psychic Ward (Warlock Only)"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        396,
+                        1
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+1 to Sigil Rancor (Warlock Only)"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        402,
+                        2
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+2 to Abyss (Warlock Only)"
+                }
+            ],
+            "displayed_runeword_attributes": [],
+            "combined_magic_attributes": [
+                {
+                    "id": 7,
+                    "values": [
+                        5
+                    ],
+                    "name": "maxhp"
+                },
+                {
+                    "id": 16,
+                    "values": [
+                        93
+                    ],
+                    "name": "item_armor_percent"
+                },
+                {
+                    "id": 20,
+                    "values": [
+                        20
+                    ],
+                    "name": "toblock"
+                },
+                {
+                    "id": 52,
+                    "values": [
+                        3,
+                        5
+                    ],
+                    "name": "magicmindam"
+                },
+                {
+                    "id": 78,
+                    "values": [
+                        1
+                    ],
+                    "name": "item_attackertakesdamage"
+                },
+                {
+                    "id": 89,
+                    "values": [
+                        2
+                    ],
+                    "name": "item_lightradius"
+                },
+                {
+                    "id": 102,
+                    "values": [
+                        30
+                    ],
+                    "name": "item_fasterblockrate"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        387,
+                        2
+                    ],
+                    "name": "item_singleskill"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        396,
+                        1
+                    ],
+                    "name": "item_singleskill"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        402,
+                        2
+                    ],
+                    "name": "item_singleskill"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        402,
+                        2
+                    ],
+                    "name": "item_singleskill"
+                }
+            ],
+            "displayed_combined_magic_attributes": [
+                {
+                    "id": 7,
+                    "values": [
+                        5
+                    ],
+                    "name": "maxhp",
+                    "description": "+5 to Life"
+                },
+                {
+                    "id": 16,
+                    "values": [
+                        93
+                    ],
+                    "name": "item_armor_percent",
+                    "description": "+93% Enhanced Defense"
+                },
+                {
+                    "id": 20,
+                    "values": [
+                        20
+                    ],
+                    "name": "toblock",
+                    "description": "20% Increased Chance of Blocking"
+                },
+                {
+                    "id": 52,
+                    "values": [
+                        3,
+                        5
+                    ],
+                    "name": "magicmindam",
+                    "description": "Adds 3-5 magic damage"
+                },
+                {
+                    "id": 78,
+                    "values": [
+                        1
+                    ],
+                    "name": "item_attackertakesdamage",
+                    "description": "Attacker Takes Damage of 1"
+                },
+                {
+                    "id": 89,
+                    "values": [
+                        2
+                    ],
+                    "name": "item_lightradius",
+                    "description": "+2 to Light Radius"
+                },
+                {
+                    "id": 102,
+                    "values": [
+                        30
+                    ],
+                    "name": "item_fasterblockrate",
+                    "description": "+30% Faster Block Rate"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        387,
+                        2
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+2 to Psychic Ward (Warlock Only)"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        396,
+                        1
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+1 to Sigil Rancor (Warlock Only)"
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        402,
+                        2
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+2 to Abyss (Warlock Only)",
+                    "visible": false
+                },
+                {
+                    "id": 107,
+                    "values": [
+                        402,
+                        2
+                    ],
+                    "name": "item_singleskill",
+                    "description": "+2 to Abyss (Warlock Only)"
+                }
+            ]
+        },
+        {
+            "_unknown_data": {
+                "b0_3": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0
+                },
+                "b5_10": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0,
+                    "5": 0
+                },
+                "b12": {
+                    "0": 0
+                },
+                "b14_15": {
+                    "0": 0,
+                    "1": 0
+                },
+                "b18_20": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0
+                },
+                "b23": {
+                    "0": 1
+                },
+                "b25": {
+                    "0": 0
+                },
+                "b27_31": {
+                    "0": 0,
+                    "1": 0,
+                    "2": 0,
+                    "3": 0,
+                    "4": 0
+                },
+                "chest_stackable": 0
+            },
+            "identified": 1,
+            "socketed": 0,
+            "new": 0,
+            "is_ear": 0,
+            "starter_item": 0,
+            "simple_item": 0,
+            "ethereal": 0,
+            "personalized": 0,
+            "given_runeword": 0,
+            "version": "101",
+            "location_id": 0,
+            "equipped_id": 0,
+            "position_x": 0,
+            "position_y": 4,
+            "alt_position_id": 5,
+            "type": "amu",
+            "categories": [
+                "Amulet",
+                "Miscellaneous"
+            ],
+            "type_id": 4,
+            "nr_of_items_in_sockets": 0,
+            "id": 2429566164,
+            "level": 75,
+            "quality": 6,
+            "multiple_pictures": 1,
+            "picture_id": 2,
+            "class_specific": 0,
+            "rare_name_id": 156,
+            "rare_name": "Beast",
+            "rare_name_id2": 135,
+            "rare_name2": "Collar",
+            "magical_name_ids": [
+                412,
+                315,
+                712,
+                277,
+                null,
+                244
+            ],
+            "timestamp": 0,
+            "magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        18
+                    ],
+                    "name": "dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        13
+                    ],
+                    "name": "maxhp"
+                },
+                {
+                    "id": 45,
+                    "values": [
+                        30
+                    ],
+                    "name": "poisonresist"
+                },
+                {
+                    "id": 79,
+                    "values": [
+                        26
+                    ],
+                    "name": "item_goldbonus"
+                },
+                {
+                    "id": 83,
+                    "values": [
+                        7,
+                        1
+                    ],
+                    "name": "item_addclassskills"
+                }
+            ],
+            "type_name": "Amulet",
+            "inv_file": "invamu3",
+            "inv_height": 1,
+            "inv_width": 1,
+            "transform_color": "dgld",
+            "displayed_magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        18
+                    ],
+                    "name": "dexterity",
+                    "description": "+18 to Dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        13
+                    ],
+                    "name": "maxhp",
+                    "description": "+13 to Life"
+                },
+                {
+                    "id": 45,
+                    "values": [
+                        30
+                    ],
+                    "name": "poisonresist",
+                    "description": "Poison Resist +30%"
+                },
+                {
+                    "id": 79,
+                    "values": [
+                        26
+                    ],
+                    "name": "item_goldbonus",
+                    "description": "26% Extra Gold from Monsters"
+                },
+                {
+                    "id": 83,
+                    "values": [
+                        7,
+                        1
+                    ],
+                    "name": "item_addclassskills",
+                    "description": "+1 %+d to Warlock Skill Levels"
+                }
+            ],
+            "displayed_runeword_attributes": [],
+            "combined_magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        18
+                    ],
+                    "name": "dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        13
+                    ],
+                    "name": "maxhp"
+                },
+                {
+                    "id": 45,
+                    "values": [
+                        30
+                    ],
+                    "name": "poisonresist"
+                },
+                {
+                    "id": 79,
+                    "values": [
+                        26
+                    ],
+                    "name": "item_goldbonus"
+                },
+                {
+                    "id": 83,
+                    "values": [
+                        7,
+                        1
+                    ],
+                    "name": "item_addclassskills"
+                }
+            ],
+            "displayed_combined_magic_attributes": [
+                {
+                    "id": 2,
+                    "values": [
+                        18
+                    ],
+                    "name": "dexterity",
+                    "description": "+18 to Dexterity"
+                },
+                {
+                    "id": 7,
+                    "values": [
+                        13
+                    ],
+                    "name": "maxhp",
+                    "description": "+13 to Life"
+                },
+                {
+                    "id": 45,
+                    "values": [
+                        30
+                    ],
+                    "name": "poisonresist",
+                    "description": "Poison Resist +30%"
+                },
+                {
+                    "id": 79,
+                    "values": [
+                        26
+                    ],
+                    "name": "item_goldbonus",
+                    "description": "26% Extra Gold from Monsters"
+                },
+                {
+                    "id": 83,
+                    "values": [
+                        7,
+                        1
+                    ],
+                    "name": "item_addclassskills",
+                    "description": "+1 %+d to Warlock Skill Levels"
+                }
+            ]
+        }
+    ],
+    "corpse_items": [],
+    "is_dead": 0,
+    "merc_items": [],
+    "item_bonuses": []
+}

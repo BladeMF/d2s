@@ -1,10 +1,12 @@
 //todo define types for these
-export interface IConfig {
+export interface IConfig
+{
   extendedStash?: boolean;
   sortProperties?: boolean;
 }
 
-export interface IConstantData {
+export interface IConstantData
+{
   classes: any[];
   skills: any[];
   magic_prefixes: any[];
@@ -21,7 +23,8 @@ export interface IConstantData {
   unq_items: any[];
 }
 
-export interface ID2S {
+export interface ID2S
+{
   header: IHeader;
   attributes: IAttributes;
   item_bonuses: IMagicProperty[];
@@ -33,15 +36,18 @@ export interface ID2S {
   is_dead: number;
 }
 
-export interface IAttributes {
+export interface IAttributes
+{
   [key: string]: number;
 }
 
-export interface IMenuAppearance {
+export interface IMenuAppearance
+{
   graphic: number;
   tint: number;
 }
-export interface ICharMenuAppearance {
+export interface ICharMenuAppearance
+{
   //composite.txt
   head: IMenuAppearance;
   torso: IMenuAppearance;
@@ -61,18 +67,21 @@ export interface ICharMenuAppearance {
   special8: IMenuAppearance;
 }
 
-export interface IDifficulty {
+export interface IDifficulty
+{
   Normal: number;
   Nightmare: number;
   Hell: number;
 }
 
-export interface INPC {
+export interface INPC
+{
   intro: boolean;
   congrats: boolean;
 }
 
-export interface INPCS {
+export interface INPCS
+{
   warriv_act_ii: INPC;
   charsi: INPC;
   warriv_act_i: INPC;
@@ -101,7 +110,8 @@ export interface INPCS {
   nihlathak: INPC;
 }
 
-export interface IQuest {
+export interface IQuest
+{
   unk15: boolean;
   unk14: boolean;
   done_recently: boolean; //13
@@ -120,7 +130,8 @@ export interface IQuest {
   is_requirement_completed: boolean; //0
 }
 
-export interface IActIQuests {
+export interface IActIQuests
+{
   introduced: boolean;
   den_of_evil: IQuest;
   sisters_burial_grounds: IQuest;
@@ -131,7 +142,8 @@ export interface IActIQuests {
   completed: boolean;
 }
 
-export interface IActIWaypoints {
+export interface IActIWaypoints
+{
   rogue_encampement: boolean;
   cold_plains: boolean;
   stony_field: boolean;
@@ -143,7 +155,8 @@ export interface IActIWaypoints {
   catacombs_lvl_2: boolean;
 }
 
-export interface IActIIQuests {
+export interface IActIIQuests
+{
   introduced: boolean;
   radaments_lair: IQuest;
   the_horadric_staff: IQuest;
@@ -154,7 +167,8 @@ export interface IActIIQuests {
   completed: boolean;
 }
 
-export interface IActIIWaypoints {
+export interface IActIIWaypoints
+{
   lut_gholein: boolean;
   sewers_lvl_2: boolean;
   dry_hills: boolean;
@@ -166,7 +180,8 @@ export interface IActIIWaypoints {
   canyon_of_the_magi: boolean;
 }
 
-export interface IActIIIQuests {
+export interface IActIIIQuests
+{
   introduced: boolean;
   lam_esens_tome: IQuest;
   khalims_will: IQuest;
@@ -177,7 +192,8 @@ export interface IActIIIQuests {
   completed: boolean;
 }
 
-export interface IActIIIWaypoints {
+export interface IActIIIWaypoints
+{
   kurast_docks: boolean;
   spider_forest: boolean;
   great_marsh: boolean;
@@ -189,7 +205,8 @@ export interface IActIIIWaypoints {
   durance_of_hate_lvl_2: boolean;
 }
 
-export interface IActIVQuests {
+export interface IActIVQuests
+{
   introduced: boolean;
   the_fallen_angel: IQuest;
   terrors_end: IQuest;
@@ -197,13 +214,15 @@ export interface IActIVQuests {
   completed: boolean;
 }
 
-export interface IActIVWaypoints {
+export interface IActIVWaypoints
+{
   the_pandemonium_fortress: boolean;
   city_of_the_damned: boolean;
   river_of_flame: boolean;
 }
 
-export interface IActVQuests {
+export interface IActVQuests
+{
   introduced: boolean;
   siege_on_harrogath: IQuest;
   rescue_on_mount_arreat: IQuest;
@@ -214,7 +233,8 @@ export interface IActVQuests {
   completed: boolean;
 }
 
-export interface IActVWaypoints {
+export interface IActVWaypoints
+{
   harrogath: boolean;
   frigid_highlands: boolean;
   arreat_plateau: boolean;
@@ -226,7 +246,8 @@ export interface IActVWaypoints {
   worldstone_keep_lvl_2: boolean;
 }
 
-export interface IQuests {
+export interface IQuests
+{
   act_i: IActIQuests;
   act_ii: IActIIQuests;
   act_iii: IActIIIQuests;
@@ -234,7 +255,8 @@ export interface IQuests {
   act_v: IActVQuests;
 }
 
-export interface IWaypoints {
+export interface IWaypoints
+{
   act_i: IActIWaypoints;
   act_ii: IActIIWaypoints;
   act_iii: IActIIIWaypoints;
@@ -242,19 +264,22 @@ export interface IWaypoints {
   act_v: IActVWaypoints;
 }
 
-export interface INPCData {
+export interface INPCData
+{
   normal: INPCS;
   nm: INPCS;
   hell: INPCS;
 }
 
-export interface IWaypointData {
+export interface IWaypointData
+{
   normal: IWaypoints;
   nm: IWaypoints;
   hell: IWaypoints;
 }
 
-export interface IHeader {
+export interface IHeader
+{
   identifier: string;
   checksum: string;
   name: string;
@@ -287,20 +312,23 @@ export interface IHeader {
   merc_experience: number;
 }
 
-export interface IStatus {
+export interface IStatus
+{
   expansion: boolean;
   died: boolean;
   hardcore: boolean;
   ladder: boolean;
 }
 
-export interface ISkill {
+export interface ISkill
+{
   id: number;
   points: number;
   name: string;
 }
 
-export interface IItem {
+export interface IItem
+{
   identified: number;
   socketed: number;
   new: number;
@@ -379,28 +407,39 @@ export interface IItem {
     b25?: Uint8Array;
     b27_31?: Uint8Array;
     plist_flag?: number;
+    trail_data?: Uint8Array;
   };
   rare_name_id: number;
   rare_name_id2: number;
   displayed_magic_attributes: IMagicProperty[];
   displayed_runeword_attributes: IMagicProperty[];
   displayed_combined_magic_attributes: IMagicProperty[];
+  chronicle: IChronicle;
 }
 
-export interface IWeaponDamage {
+export interface IChronicle
+{
+  monsterId: number;
+  timestamp: number;
+}
+
+export interface IWeaponDamage
+{
   mindam: number;
   maxdam: number;
   twohandmindam: number;
   twohandmaxdam: number;
 }
 
-export interface IEarAttributes {
+export interface IEarAttributes
+{
   class: number;
   level: number;
   name: string;
 }
 
-export interface IMagicProperty {
+export interface IMagicProperty
+{
   id: number;
   name: string;
   values: number[];
@@ -410,12 +449,14 @@ export interface IMagicProperty {
   op_stats: string[];
 }
 
-export enum EStashType {
+export enum EStashType
+{
   shared,
   private,
 }
 
-export interface IStash {
+export interface IStash
+{
   version: string;
   type: EStashType;
   pageCount: number;
@@ -424,13 +465,15 @@ export interface IStash {
   pages: IStashPage[];
 }
 
-export interface IStashPage {
+export interface IStashPage
+{
   name: string;
   type: number;
   items: IItem[];
 }
 
-export enum EItemQuality {
+export enum EItemQuality
+{
   normal,
   exceptional,
   elite,

@@ -2,7 +2,8 @@ import * as types from "./types";
 import { BitReader } from "../binary/bitreader";
 import { BitWriter } from "../binary/bitwriter";
 
-export async function readSkills(char: types.ID2S, reader: BitReader, constants: types.IConstantData) {
+export async function readSkills(char: types.ID2S, reader: BitReader, constants: types.IConstantData)
+{
   char.skills = [] as types.ISkill[];
   const offset = SkillOffset[<string>char.header.class];
   const header = reader.ReadString(2); //0x0000 [skills header = 0x69, 0x66 "if"]
@@ -24,7 +25,8 @@ export async function readSkills(char: types.ID2S, reader: BitReader, constants:
   }
 }
 
-export async function writeSkills(char: types.ID2S, constants: types.IConstantData): Promise<Uint8Array> {
+export async function writeSkills(char: types.ID2S, constants: types.IConstantData): Promise<Uint8Array>
+{
   const writer = new BitWriter();
   writer.WriteString("if", 2); //0x0000 [skills header = 0x69, 0x66 "if"]
   //probably array length checking/sorting of skills by id...
@@ -34,7 +36,8 @@ export async function writeSkills(char: types.ID2S, constants: types.IConstantDa
   return writer.ToArray();
 }
 
-interface ISkillOffset {
+interface ISkillOffset
+{
   [key: string]: number;
 }
 
@@ -46,4 +49,5 @@ const SkillOffset: ISkillOffset = {
   Barbarian: 126,
   Druid: 221,
   Assassin: 251,
+  Warlock: 373,
 };

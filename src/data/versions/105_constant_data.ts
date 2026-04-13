@@ -1,4 +1,4 @@
-export let constants = 
+export let constants =
 {
   "classes": [
     {
@@ -1293,7 +1293,7 @@ export let constants =
       "c": "war"
     },
     {
-      "s": "Levitate",
+      "s": "Levitation Mastery",
       "c": "war"
     },
     {
