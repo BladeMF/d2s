@@ -2545,7 +2545,7 @@
                         1
                     ],
                     "name": "item_addclassskills",
-                    "description": "+1 %+d to Warlock Skill Levels"
+                    "description": "+1 to Warlock Skill Levels"
                 }
             ],
             "displayed_runeword_attributes": [],
@@ -2627,7 +2627,7 @@
                         1
                     ],
                     "name": "item_addclassskills",
-                    "description": "+1 %+d to Warlock Skill Levels"
+                    "description": "+1 to Warlock Skill Levels"
                 }
             ]
         }

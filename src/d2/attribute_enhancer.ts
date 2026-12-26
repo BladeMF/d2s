@@ -244,9 +244,9 @@ function _enhanceAttributeDescription(
           descString = `+%d% ${descString.replace(/}/gi, "").replace(/%\+?d%%/gi, "")}`;
         }
       }
-      property.description = descString.replace(/%d/gi, () => {
+      property.description = descString.replace(/%\+?d/gi, (placeholder: string) => {
         const v = property.values[count++];
-        return v;
+        return `${placeholder.includes("+") ? "+" : ""}${v}`;
       });
     } else {
       _descFunc(property, constants, v, descFunc, descVal, descString, desc2);
@@ -366,7 +366,7 @@ function _descFunc(
     }
     case 13: {
       const clazz = constants.classes[property.values[0]];
-      property.description = `${sign}${v} ${clazz.as}`;
+      property.description = _sprintf(clazz.as, v);
       break;
     }
     case 14: {

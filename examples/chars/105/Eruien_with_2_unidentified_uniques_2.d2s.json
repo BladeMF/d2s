@@ -3430,7 +3430,7 @@
                         2
                     ],
                     "name": "item_addclassskills",
-                    "description": "+2 %+d to Sorceress Skill Levels"
+                    "description": "+2 to Sorceress Skill Levels"
                 }
             ],
             "displayed_runeword_attributes": [],
@@ -3514,7 +3514,7 @@
                         2
                     ],
                     "name": "item_addclassskills",
-                    "description": "+2 %+d to Sorceress Skill Levels"
+                    "description": "+2 to Sorceress Skill Levels"
                 }
             ]
         },

@@ -416,6 +416,15 @@ export async function readItem(
     }
   }
 
+  // Some v105 chronicle records include a zero-filled 64-bit extension before the next item.
+  if (
+    version === 105
+    && item.chronicle
+    && reader.offset + 64 <= reader.bits.length
+    && reader.bits.subarray(reader.offset, reader.offset + 64).every((bit) => bit === 0)
+  ) {
+    reader.SkipBytes(8);
+  }
   return item;
 }
 

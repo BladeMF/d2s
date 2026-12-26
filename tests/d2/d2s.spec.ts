@@ -167,6 +167,19 @@ describe("d2s", () =>
 
   describe("v105 character tests", async () =>
   {
+    it("reads chronicle zero extension before next item", async () =>
+    {
+      setConstantData(105, version105.constants);
+      const inputstream = fs.readFileSync(
+        path.join(__dirname, "../../examples/chars/105/live_chronicle_zero_extension.d2s")
+      );
+      const save = await read(inputstream);
+
+      expect(save.items).to.have.length(90);
+      expect(save.items[87].unique_name).to.eq("Arioc's Needle");
+      expect(save.items[88].runeword_name).to.eq("Heart of the Oak");
+    });
+
     const testCases = {
       "1 unidentified set": path.join(__dirname, "../../examples/chars/105/Eruien_with_1_unidentified_set.d2s"),
       "1 unidentified unique": path.join(__dirname, "../../examples/chars/105/Eruien_with_1_unidentified_unique.d2s"),
