@@ -12771,6 +12771,10 @@ export let constants =
       "c": "usk"
     },
     {
+      "n": "Horazon's Dominion",
+      "c": "xpl"
+    },
+    {
       "n": "Horazon's Hold",
       "c": "xlg"
     },
